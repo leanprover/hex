@@ -44,47 +44,47 @@ core) instead of the aggregator.
 # Libraries
 
 Each computational library is Mathlib-free; its Mathlib correspondence proofs
-and Mathlib-facing API, where they exist, live in a separate `*-mathlib`
+and Mathlib-facing API, where they exist, live in a separate `*-theory`
 library. A library whose subject is a Mathlib-facing tactic, such as
-`hex-rcf`, has no computational half and appears only in the Mathlib column.
+`hex-rcf`, has no computational half and appears only in the Theory column.
 
 <!-- LIBRARIES:BEGIN (generated from released.yml; do not edit by hand) -->
-| Component | Computational | Mathlib layer |
+| Component | Computational | Theory |
 |---|---|---|
 | Foundations | [HexBasic](https://github.com/leanprover/hex-basic) | n/a |
-| Fixed-precision power series | [HexTruncatedSeries](https://github.com/leanprover/hex-truncated-series) | [HexTruncatedSeriesMathlib](https://github.com/leanprover/hex-truncated-series-mathlib) |
+| Fixed-precision power series | [HexTruncatedSeries](https://github.com/leanprover/hex-truncated-series) | [HexTruncatedSeriesTheory](https://github.com/leanprover/hex-truncated-series-theory) |
 | Exact word arithmetic | [HexArith](https://github.com/leanprover/hex-arith) | n/a |
 | CRT and rational reconstruction | [HexModular](https://github.com/leanprover/hex-modular) | n/a |
-| Certified primality | [HexPrimality](https://github.com/leanprover/hex-primality) | [HexPrimalityMathlib](https://github.com/leanprover/hex-primality-mathlib) |
-| Bounded elliptic-curve certificates | [HexECPP](https://github.com/leanprover/hex-ecpp) | [HexECPPMathlib](https://github.com/leanprover/hex-ecpp-mathlib) |
-| Dense univariate polynomials | [HexPoly](https://github.com/leanprover/hex-poly) | [HexPolyMathlib](https://github.com/leanprover/hex-poly-mathlib) |
+| Certified primality | [HexPrimality](https://github.com/leanprover/hex-primality) | [HexPrimalityTheory](https://github.com/leanprover/hex-primality-theory) |
+| Bounded elliptic-curve certificates | [HexECPP](https://github.com/leanprover/hex-ecpp) | [HexECPPTheory](https://github.com/leanprover/hex-ecpp-theory) |
+| Dense univariate polynomials | [HexPoly](https://github.com/leanprover/hex-poly) | [HexPolyTheory](https://github.com/leanprover/hex-poly-theory) |
 | Fast dense-polynomial algorithms | [HexPolyFast](https://github.com/leanprover/hex-poly-fast) | n/a |
-| Modular arithmetic | [HexModArith](https://github.com/leanprover/hex-mod-arith) | [HexModArithMathlib](https://github.com/leanprover/hex-mod-arith-mathlib) |
-| Sparse multivariate polynomials | [HexMvPoly](https://github.com/leanprover/hex-mv-poly) | [HexMvPolyMathlib](https://github.com/leanprover/hex-mv-poly-mathlib) |
-| Matrices | [HexMatrix](https://github.com/leanprover/hex-matrix) | [HexMatrixMathlib](https://github.com/leanprover/hex-matrix-mathlib) |
-| Polynomials over a prime field | [HexPolyFp](https://github.com/leanprover/hex-poly-fp) | [HexPolyFpMathlib](https://github.com/leanprover/hex-poly-fp-mathlib) |
-| Sparse univariate polynomials | [HexSparsePoly](https://github.com/leanprover/hex-sparse-poly) | [HexSparsePolyMathlib](https://github.com/leanprover/hex-sparse-poly-mathlib) |
-| Integer polynomials | [HexPolyZ](https://github.com/leanprover/hex-poly-z) | [HexPolyZMathlib](https://github.com/leanprover/hex-poly-z-mathlib) |
+| Modular arithmetic | [HexModArith](https://github.com/leanprover/hex-mod-arith) | [HexModArithTheory](https://github.com/leanprover/hex-mod-arith-theory) |
+| Sparse multivariate polynomials | [HexMvPoly](https://github.com/leanprover/hex-mv-poly) | [HexMvPolyTheory](https://github.com/leanprover/hex-mv-poly-theory) |
+| Matrices | [HexMatrix](https://github.com/leanprover/hex-matrix) | [HexMatrixTheory](https://github.com/leanprover/hex-matrix-theory) |
+| Polynomials over a prime field | [HexPolyFp](https://github.com/leanprover/hex-poly-fp) | [HexPolyFpTheory](https://github.com/leanprover/hex-poly-fp-theory) |
+| Sparse univariate polynomials | [HexSparsePoly](https://github.com/leanprover/hex-sparse-poly) | [HexSparsePolyTheory](https://github.com/leanprover/hex-sparse-poly-theory) |
+| Integer polynomials | [HexPolyZ](https://github.com/leanprover/hex-poly-z) | [HexPolyZTheory](https://github.com/leanprover/hex-poly-z-theory) |
 | Quotient rings `F_p[x]/(f)` | [HexGFqRing](https://github.com/leanprover/hex-gfq-ring) | n/a |
-| Hensel lifting | [HexHensel](https://github.com/leanprover/hex-hensel) | [HexHenselMathlib](https://github.com/leanprover/hex-hensel-mathlib) |
-| Complex root isolation | [HexRoots](https://github.com/leanprover/hex-roots) | [HexRootsMathlib](https://github.com/leanprover/hex-roots-mathlib) |
-| Real root isolation | [HexRealRoots](https://github.com/leanprover/hex-real-roots) | [HexRealRootsMathlib](https://github.com/leanprover/hex-real-roots-mathlib) |
-| Row reduction | [HexRowReduce](https://github.com/leanprover/hex-row-reduce) | [HexRowReduceMathlib](https://github.com/leanprover/hex-row-reduce-mathlib) |
-| Finite-field factorization | [HexBerlekamp](https://github.com/leanprover/hex-berlekamp) | [HexBerlekampMathlib](https://github.com/leanprover/hex-berlekamp-mathlib) |
+| Hensel lifting | [HexHensel](https://github.com/leanprover/hex-hensel) | [HexHenselTheory](https://github.com/leanprover/hex-hensel-theory) |
+| Complex root isolation | [HexRoots](https://github.com/leanprover/hex-roots) | [HexRootsTheory](https://github.com/leanprover/hex-roots-theory) |
+| Real root isolation | [HexRealRoots](https://github.com/leanprover/hex-real-roots) | [HexRealRootsTheory](https://github.com/leanprover/hex-real-roots-theory) |
+| Row reduction | [HexRowReduce](https://github.com/leanprover/hex-row-reduce) | [HexRowReduceTheory](https://github.com/leanprover/hex-row-reduce-theory) |
+| Finite-field factorization | [HexBerlekamp](https://github.com/leanprover/hex-berlekamp) | [HexBerlekampTheory](https://github.com/leanprover/hex-berlekamp-theory) |
 | Conway polynomials | [HexConway](https://github.com/leanprover/hex-conway) | n/a |
 | Finite fields `F_p[x]/(f)` | [HexGFqField](https://github.com/leanprover/hex-gfq-field) | n/a |
-| Packed GF(2) polynomials | [HexGF2](https://github.com/leanprover/hex-gf2) | [HexGF2Mathlib](https://github.com/leanprover/hex-gf2-mathlib) |
-| Canonical finite fields | [HexGFq](https://github.com/leanprover/hex-gfq) | [HexGFqMathlib](https://github.com/leanprover/hex-gfq-mathlib) |
-| Determinants | [HexDeterminant](https://github.com/leanprover/hex-determinant) | [HexDeterminantMathlib](https://github.com/leanprover/hex-determinant-mathlib) |
-| Bareiss determinant | [HexBareiss](https://github.com/leanprover/hex-bareiss) | [HexBareissMathlib](https://github.com/leanprover/hex-bareiss-mathlib) |
-| Gram-Schmidt | [HexGramSchmidt](https://github.com/leanprover/hex-gram-schmidt) | [HexGramSchmidtMathlib](https://github.com/leanprover/hex-gram-schmidt-mathlib) |
-| LLL lattice reduction | [HexLLL](https://github.com/leanprover/hex-lll) | [HexLLLMathlib](https://github.com/leanprover/hex-lll-mathlib) |
-| Integer polynomial factorization | [HexBerlekampZassenhaus](https://github.com/leanprover/hex-berlekamp-zassenhaus) | [HexBerlekampZassenhausMathlib](https://github.com/leanprover/hex-berlekamp-zassenhaus-mathlib) |
-| Permutation groups | [HexPermGroup](https://github.com/leanprover/hex-perm-group) | [HexPermGroupMathlib](https://github.com/leanprover/hex-perm-group-mathlib) |
-| Graph canonical labelling | [HexGraphIso](https://github.com/leanprover/hex-graph-iso) | [HexGraphIsoMathlib](https://github.com/leanprover/hex-graph-iso-mathlib) |
-| Resultants and discriminants | [HexResultant](https://github.com/leanprover/hex-resultant) | [HexResultantMathlib](https://github.com/leanprover/hex-resultant-mathlib) |
-| Algebraic numbers | [HexNumberField](https://github.com/leanprover/hex-number-field) | [HexNumberFieldMathlib](https://github.com/leanprover/hex-number-field-mathlib) |
-| Number field towers | [HexNumberFieldTower](https://github.com/leanprover/hex-number-field-tower) | [HexNumberFieldTowerMathlib](https://github.com/leanprover/hex-number-field-tower-mathlib) |
+| Packed GF(2) polynomials | [HexGF2](https://github.com/leanprover/hex-gf2) | [HexGF2Theory](https://github.com/leanprover/hex-gf2-theory) |
+| Canonical finite fields | [HexGFq](https://github.com/leanprover/hex-gfq) | [HexGFqTheory](https://github.com/leanprover/hex-gfq-theory) |
+| Determinants | [HexDeterminant](https://github.com/leanprover/hex-determinant) | [HexDeterminantTheory](https://github.com/leanprover/hex-determinant-theory) |
+| Bareiss determinant | [HexBareiss](https://github.com/leanprover/hex-bareiss) | [HexBareissTheory](https://github.com/leanprover/hex-bareiss-theory) |
+| Gram-Schmidt | [HexGramSchmidt](https://github.com/leanprover/hex-gram-schmidt) | [HexGramSchmidtTheory](https://github.com/leanprover/hex-gram-schmidt-theory) |
+| LLL lattice reduction | [HexLLL](https://github.com/leanprover/hex-lll) | [HexLLLTheory](https://github.com/leanprover/hex-lll-theory) |
+| Integer polynomial factorization | [HexBerlekampZassenhaus](https://github.com/leanprover/hex-berlekamp-zassenhaus) | [HexBerlekampZassenhausTheory](https://github.com/leanprover/hex-berlekamp-zassenhaus-theory) |
+| Permutation groups | [HexPermGroup](https://github.com/leanprover/hex-perm-group) | [HexPermGroupTheory](https://github.com/leanprover/hex-perm-group-theory) |
+| Graph canonical labelling | [HexGraphIso](https://github.com/leanprover/hex-graph-iso) | [HexGraphIsoTheory](https://github.com/leanprover/hex-graph-iso-theory) |
+| Resultants and discriminants | [HexResultant](https://github.com/leanprover/hex-resultant) | [HexResultantTheory](https://github.com/leanprover/hex-resultant-theory) |
+| Algebraic numbers | [HexNumberField](https://github.com/leanprover/hex-number-field) | [HexNumberFieldTheory](https://github.com/leanprover/hex-number-field-theory) |
+| Number field towers | [HexNumberFieldTower](https://github.com/leanprover/hex-number-field-tower) | [HexNumberFieldTowerTheory](https://github.com/leanprover/hex-number-field-tower-theory) |
 | Real-closed-field decision (`rcf` tactic) | n/a | [HexRCF](https://github.com/leanprover/hex-rcf) |
 <!-- LIBRARIES:END -->
 
